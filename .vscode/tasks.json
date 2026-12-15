@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Auto-commit changes",
+      "type": "process",
+      "command": "python3",
+      "args": ["${workspaceFolder}/.vscode/auto_commit.py"],
+      "isBackground": true,
+      "problemMatcher": [],
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    }
+  ]
+}

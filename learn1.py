@@ -1,2 +1,2 @@
 print("hello world")
-name=input("entr ur namem")
+name=input("enter your name: ")
